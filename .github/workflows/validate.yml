@@ -1,4 +1,4 @@
-name: Validate Files
+name: Validate files
 on: push
 jobs:
   validate-file:
