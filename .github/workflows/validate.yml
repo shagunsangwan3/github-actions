@@ -1,16 +1,19 @@
 name: Validate files
+
 on: push
+
 jobs:
   validate-file:
-    runs-on: Ubuntu-latest
-    
-    steps:
-    - name: get-repo-code
-      uses: actions/checkout@v4
-      
-    - name: validate html file
-      run: test -f index.html
+    runs-on: ubuntu-latest
 
-    - name: validate js file
-      run: test -f script.js
-        
+    steps:
+      - name: get-repo-code
+        uses: actions/checkout@v4
+
+      - name: validate html file
+        run: test -f index.html
+
+      - name: validate js file
+        run: test -f script.js
+
+
